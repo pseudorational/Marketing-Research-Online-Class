@@ -11,31 +11,31 @@ The materials in this repository correspond to the lectures and walkthroughs ava
 ## Modules
 Below is the list of modules covered in this class. Click on each link to navigate to the module directory, which contains slide PDFs, relevant datasets, and specific lecture videos.
 
-### [1. Introduction to Marketing Research](1%20Introduction%20to%20Marketing%20Research/)
+### [01. Introduction to Marketing Research](01%20Introduction%20to%20Marketing%20Research/)
 This module introduces the basic concepts of marketing research, its definition, main users, standard job titles, and essential skills. It explains how research acts as a link between consumers, customers, the public, and the marketer to identify and define marketing opportunities and problems.
 
-### [2. Research Process and Problem Definition](2%20Research%20Process%20and%20Problem%20Definition/)
+### [02. Research Process and Problem Definition](02%20Research%20Process%20and%20Problem%20Definition/)
 Focuses on the systematic research process, formulating research problems, and determining the appropriate research approach. It covers the key steps of defining the problem, specifying research objectives, and establishing a framework for decision-making.
 
-### [3. Secondary Data](3%20Secondary%20Data/)
+### [03. Secondary Data](03%20Secondary%20Data/)
 Explains the differences between primary and secondary data, the criteria for evaluating secondary sources, and where to find them. It explores syndicated data and specific databases/tools like Statista, Social Explorer, and Simmons Crosstabs to locate data quickly and cost-effectively.
 
-### [4. Research Designs](4%20Research%20Designs/)
+### [04. Research Designs](04%20Research%20Designs/)
 Covers the framework of research design, focusing on exploratory research and qualitative data collection methods. It details qualitative techniques such as focus groups, in-depth interviews, projective techniques, observational methods, and ethnography to discover ideas and insights.
 
-### [5. Descriptive Research](5%20Descriptive%20Research/)
+### [05. Descriptive Research](05%20Descriptive%20Research/)
 Focuses on descriptive research designs used to systematically describe market characteristics, customer demographics, and purchasing behaviors. It answers the 'who, what, when, where, and how' questions of marketing through surveys and observational methods.
 
-### [6. Causal Design](6%20Causal%20Design/)
+### [06. Causal Design](06%20Causal%20Design/)
 Details causal research design and the concept of scientific causality. It discusses the conditions for inferring causality—concomitant variation, temporal ordering, and ruling out other explanations—and details the structure of experiments, randomized control trials, and A/B testing.
 
-### [7. Survey Scales and Questionnaire Design](7%20Survey%20Scales%20and%20Questionnaire%20Design/)
+### [07. Survey Scales and Questionnaire Design](07%20Survey%20Scales%20and%20Questionnaire%20Design/)
 Explores the measurement and scaling process in surveys, comparing comparative and non-comparative scales. It guides you through the step-by-step questionnaire design process, question wording, itemized rating scales, multi-item scales, and the evaluation of reliability and validity.
 
-### [8. Sample Design and Data Collection](8%20Sample%20Design%20and%20Data%20Collection/)
+### [08. Sample Design and Data Collection](08%20Sample%20Design%20and%20Data%20Collection/)
 Details the sampling design process, outlining differences between sample and census surveys. It covers target population definition, sampling frames, classifications of probability and non-probability sampling techniques, sample size determination, and the management of sampling/non-sampling errors in data collection.
 
-### [9. Data Preparation](9%20Data%20Preparation/)
+### [09. Data Preparation](09%20Data%20Preparation/)
 Covers the critical stage of preparing survey data for analysis. It outlines developing a coding schema, labeling, cleaning, and editing data, filtering, transforming variables, and addressing missing values using statistical software such as SPSS.
 
 ### [10. Data Summary and Comparative Analysis](10%20Data%20Summary%20and%20Comparative%20Analysis/)

@@ -80,55 +80,55 @@ videos = {
 modules = [
     {
         "num": 1,
-        "dir": "1 Introduction to Marketing Research",
+        "dir": "01 Introduction to Marketing Research",
         "title": "Introduction to Marketing Research",
         "description": "This module introduces the basic concepts of marketing research, its definition, main users, standard job titles, and essential skills. It explains how research acts as a link between consumers, customers, the public, and the marketer to identify and define marketing opportunities and problems."
     },
     {
         "num": 2,
-        "dir": "2 Research Process and Problem Definition",
+        "dir": "02 Research Process and Problem Definition",
         "title": "Research Process and Problem Definition",
         "description": "Focuses on the systematic research process, formulating research problems, and determining the appropriate research approach. It covers the key steps of defining the problem, specifying research objectives, and establishing a framework for decision-making."
     },
     {
         "num": 3,
-        "dir": "3 Secondary Data",
+        "dir": "03 Secondary Data",
         "title": "Secondary Data",
         "description": "Explains the differences between primary and secondary data, the criteria for evaluating secondary sources, and where to find them. It explores syndicated data and specific databases/tools like Statista, Social Explorer, and Simmons Crosstabs to locate data quickly and cost-effectively."
     },
     {
         "num": 4,
-        "dir": "4 Research Designs",
+        "dir": "04 Research Designs",
         "title": "Research Designs",
         "description": "Covers the framework of research design, focusing on exploratory research and qualitative data collection methods. It details qualitative techniques such as focus groups, in-depth interviews, projective techniques, observational methods, and ethnography to discover ideas and insights."
     },
     {
         "num": 5,
-        "dir": "5 Descriptive Research",
+        "dir": "05 Descriptive Research",
         "title": "Descriptive Research",
         "description": "Focuses on descriptive research designs used to systematically describe market characteristics, customer demographics, and purchasing behaviors. It answers the 'who, what, when, where, and how' questions of marketing through surveys and observational methods."
     },
     {
         "num": 6,
-        "dir": "6 Causal Design",
+        "dir": "06 Causal Design",
         "title": "Causal Design",
         "description": "Details causal research design and the concept of scientific causality. It discusses the conditions for inferring causality—concomitant variation, temporal ordering, and ruling out other explanations—and details the structure of experiments, randomized control trials, and A/B testing."
     },
     {
         "num": 7,
-        "dir": "7 Survey Scales and Questionnaire Design",
+        "dir": "07 Survey Scales and Questionnaire Design",
         "title": "Survey Scales and Questionnaire Design",
         "description": "Explores the measurement and scaling process in surveys, comparing comparative and non-comparative scales. It guides you through the step-by-step questionnaire design process, question wording, itemized rating scales, multi-item scales, and the evaluation of reliability and validity."
     },
     {
         "num": 8,
-        "dir": "8 Sample Design and Data Collection",
+        "dir": "08 Sample Design and Data Collection",
         "title": "Sample Design and Data Collection",
         "description": "Details the sampling design process, outlining differences between sample and census surveys. It covers target population definition, sampling frames, classifications of probability and non-probability sampling techniques, sample size determination, and the management of sampling/non-sampling errors in data collection."
     },
     {
         "num": 9,
-        "dir": "9 Data Preparation",
+        "dir": "09 Data Preparation",
         "title": "Data Preparation",
         "description": "Covers the critical stage of preparing survey data for analysis. It outlines developing a coding schema, labeling, cleaning, and editing data, filtering, transforming variables, and addressing missing values using statistical software such as SPSS."
     },
@@ -197,7 +197,9 @@ for mod in modules:
     # Build folder relative link
     # Using raw folder name with %20 for spaces
     folder_link = mod["dir"].replace(" ", "%20")
-    root_content += f"### [{mod['num']}. {mod['title']}]({folder_link}/)\n"
+    # Display double digit prefix in module title list if desired
+    num_str = f"{mod['num']:02d}"
+    root_content += f"### [{num_str}. {mod['title']}]({folder_link}/)\n"
     root_content += f"{mod['description']}\n\n"
 
 with open(root_readme_path, "w", encoding="utf-8") as f:
