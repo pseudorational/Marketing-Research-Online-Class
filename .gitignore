@@ -1,0 +1,16 @@
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local scratch files
+pdf_inspector.py
+pdf_contents.txt
